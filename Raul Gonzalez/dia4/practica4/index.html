@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="style.css"/> 
+    <link rel="icon" href="resources/fv.ico"/>
+</head>
+<body>
+<h1>Registro de clientes</h1>
+    <form method="post" action="guardar-cliente">
+        <input type="text" placeholder="Nombre y Apellido" required autofocus/><br>
+        <label>Fecha de Nacimiento</label><br>
+        <input type="date"/><br>
+        <select>
+            <option disabled selected>Elige tu ciudad</option>
+            <option >Asuncion</option>
+            <option >San Lorenzo</option>
+            <option >Fernando De La Mora</option>
+        </select><br>
+        <textarea placeholder="Escribe una direccion"></textarea><br>
+        <iframe width="425" height="350" src="https://www.openstreetmap.org/export/embed.html?bbox=-69.80712890625001%2C-29.017748018496047%2C-52.58056640625001%2C-17.790535393588964&amp;layer=mapnik" style="border: 1px solid black"></iframe><br/><small><a href="https://www.openstreetmap.org/?#map=6/-23.52/-61.19">Ver el mapa más grande</a></small>
+        <input type="text" placeholder="telefono celular"/><br>
+        <input type="email" placeholder="Correo electronico"/><br>
+        <label>Genero</label><br>
+        <input type="radio" name="Genero">Hombre<br>
+        <input type="radio" name="Genero">Mujer<br>
+        <input type="radio" name="Genero">Sin especificar<br>
+        <button class="btn btn-envio">Enviar</button>
+    </form>
+    <input type="checkbox">Acepto los terminos y Condiciones<br>
+    <input type="checkbox">Soy mayor de 18 años<br>
+</body>
+<script src="script.js"></script>
+</html>
